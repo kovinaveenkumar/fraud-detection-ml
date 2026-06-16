@@ -1,0 +1,27 @@
+{
+  "fraud_rate": 0.02243,
+  "best_model": "RandomForest",
+  "results": {
+    "LogisticRegression": {
+      "precision": 0.052,
+      "recall": 0.6577,
+      "f1": 0.0964,
+      "roc_auc": 0.75,
+      "pr_auc": 0.1081
+    },
+    "RandomForest": {
+      "precision": 0.8864,
+      "recall": 0.3482,
+      "f1": 0.5,
+      "roc_auc": 0.8781,
+      "pr_auc": 0.5962
+    },
+    "GradientBoosting": {
+      "precision": 0.8495,
+      "recall": 0.2351,
+      "f1": 0.3683,
+      "roc_auc": 0.8639,
+      "pr_auc": 0.4533
+    }
+  }
+}
